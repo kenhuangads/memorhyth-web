@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 252">
+  <!-- 屋頂上睡著的貓：跟首頁那條街同一隻 -->
+  <path fill="#BFE3F5" d="M0 0h336v252H0z"/>
+  <circle cx="262" cy="58" r="42" fill="#FFD24A" opacity=".25"/><circle cx="262" cy="58" r="26" fill="#FFD24A"/>
+  <g fill="#fff" opacity=".85"><path d="M34 74a13 13 0 0 1 8-24 21 21 0 0 1 38-6 17 17 0 0 1 24 11 11 11 0 0 1 0 19z"/><path d="M190 106a10 10 0 0 1 5-18 15 15 0 0 1 28-5 13 13 0 0 1 18 8 8 8 0 0 1 0 15z"/></g>
+  <path fill="#A9CFE0" d="M0 150h26v-24h34v16h30v-34h34v26h44v-14h34v28h40v-38h32v22h34v-16h28v100H0z"/>
+  <path fill="#FFD067" d="M30 176h276v76H30z"/><path fill="#E9B23F" d="M30 176h276v13H30z"/>
+  <path fill="#D9E1E4" d="M58 128h36a6 6 0 0 1 6 6v26H52v-26a6 6 0 0 1 6-6z"/><path fill="#A9B6BC" d="M56 160h6v16h-6zM90 160h6v16h-6zM52 140h48v5H52z"/>
+  <g fill="#3B3346"><path d="M138 176c-2-30 18-46 46-46 32 0 52 17 52 46z"/><path d="M132 146l3-24 17 12h13l17-12 3 24a27 27 0 0 1-53 6z"/><path d="M228 176c26 2 40-10 36-24-2-7-12-6-11 1 1 8-9 12-25 9z"/></g>
+  <g fill="none" stroke="#FFF3C4" stroke-width="3" stroke-linecap="round"><path d="M143 148c4 4 9 4 12 0M166 148c4 4 9 4 12 0"/></g>
+  <path fill="#F29BAA" d="M157 154h8l-4 5z"/>
+  <g fill="none" stroke="#1D5FAE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M204 104h13l-13 16h13"/><path d="M226 78h10l-10 12h10" stroke-width="4"/></g>
+  <g fill="#fff" opacity=".9"><path d="M60 206h34v24H60zM116 206h34v24h-34zM186 206h34v24h-34zM242 206h34v24h-34z"/></g>
+</svg>
